@@ -1,1 +1,2 @@
 hi, the new file is created.
+hi new file added.
