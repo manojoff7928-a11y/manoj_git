@@ -1,1 +1,2 @@
 hi, the new file is created.
+master on the way.
